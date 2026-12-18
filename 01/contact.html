@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Form — Eakarin Subsaree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Control Bar -->
+    <div class="top-bar">
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        <span>Contact Eakarin Subsaree (Ohm)</span>
+      </div>
+      <div class="controls">
+        <a href="index.html" class="btn">← กลับหน้าประวัติส่วนตัว</a>
+        <button class="btn" id="themeToggle" type="button" aria-label="Toggle Dark Mode">
+          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="themeLabel">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Contact Form Card -->
+    <section class="contact-card">
+      <div class="contact-header">
+        <div>
+          <h2>ฟอร์มสำหรับติดต่อ (Contact Form)</h2>
+          <p>กรุณากรอกข้อมูลให้ครบถ้วนทุกช่องเพื่อส่งข้อความ</p>
+        </div>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="senderName" class="form-label">ชื่อ - นามสกุล <span class="req">*</span></label>
+            <input type="text" id="senderName" class="form-input" placeholder="เช่น สมชาย ใจดี" />
+            <span class="error-text" id="errName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail" class="form-label">อีเมลติดต่อกลับ <span class="req">*</span></label>
+            <input type="email" id="senderEmail" class="form-input" placeholder="example@email.com" />
+            <span class="error-text" id="errEmail"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="messageSubject" class="form-label">หัวข้อเรื่อง <span class="req">*</span></label>
+          <input type="text" id="messageSubject" class="form-input" placeholder="เช่น สอบถามเรื่องโปรเจกต์ / นัดสัมภาษณ์ฝึกงาน" />
+          <span class="error-text" id="errSubject"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="messageBody" class="form-label">รายละเอียดข้อความ <span class="req">*</span></label>
+          <textarea id="messageBody" class="form-textarea" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+          <span class="error-text" id="errBody"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn" onclick="resetContactForm()">ล้างข้อมูล</button>
+          <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
