@@ -1,0 +1,32 @@
+<main class="calculator-page">
+  <section class="calculator-card">
+    <h2>เครื่องคิดเลข 🧮</h2>
+
+    <div class="form">
+      <label>
+        ตัวเลขที่ 1
+        <input type="text" [(ngModel)]="num1" />
+      </label>
+
+      <label>
+        Operator
+        <input type="text" [(ngModel)]="operator" placeholder="+, -, *, /" />
+      </label>
+
+      <label>
+        ตัวเลขที่ 2
+        <input type="text" [(ngModel)]="num2" />
+      </label>
+    </div>
+
+    <button class="calculate-button" type="button" (click)="calculate()">
+      🧮 คำนวณ
+    </button>
+
+    @if (error) {
+      <p class="error">{{ error }}</p>
+    }
+  </section>
+
+  <app-history-list [history]="history"></app-history-list>
+</main>
